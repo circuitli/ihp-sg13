@@ -1,0 +1,3 @@
+[submodule "deps/tt"]
+	path = deps/tt
+	url = https://github.com/circuitli/tt.git
