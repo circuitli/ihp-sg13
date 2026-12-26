@@ -1,0 +1,16 @@
+Tech Info
+------------------------------------------------------------------------
+Technology   : SG13G2
+Library      : EZ130 8T
+Revision     : v1.1
+Date         : 24 September 2026
+------------------------------------------------------------------------
+
+Release notes:
+
+v1.1:  First public release of the library after optimizations performed
+       by the lecturers. The library contains 220 cells.
+v1.0:  Version compiled after all VLSI 5 students submitted their cells,
+       for a total of 216 cells.
+v0:    Initial version of the library with 39 cells, used as a starting 
+       point for the spring'25 ``VLSI 5'' course at ETH Zurich.
