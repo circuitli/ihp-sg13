@@ -1,8 +1,5 @@
 {
-  "//": "EZ130 8T (ETH Zurich) library file wiring — vendored in the repository.",
-  "//": "dir:: paths resolve from the repository root (the LibreLane invocation",
-  "//": "CWD, mounted at /work in the container). Vendored at deps/ez130_8t,",
-  "//": "pinned to v1.1 — outside PDK drift-check coverage, the submodule pin",
+  "//": "EZ130 8T (ETH Zurich) library file wiring — Pinned to v1.1 — outside PDK drift-check coverage, the submodule pin",
   "//": "is the version control. Filenames inferred from IHP convention + the",
   "//": "v1.1 databook — verify against the actual download. Power pin names",
   "//": "unverified: dump USE POWER from the EZ LEF before the first harden.",
@@ -10,24 +7,24 @@
   "pdk::ihp-sg13g2": {
     "STD_CELL_LIBRARY": "ez130_8t",
     "TECH_LEFS": {
-      "*": "dir::deps/ihp-sg13/libs/ez8/lef/ez130_sg13g2_tech.lef"
+      "*": "dir::$(PDK_LIB_DIR)/libs/ez8/lef/ez130_sg13g2_tech.lef"
     },
-    "CELL_LEFS": "dir::deps/ihp-sg13/libs/ez8/lef/ez130_8t.lef",
-    "LIB": "dir::deps/ihp-sg13/libs/ez8/lib/ez130_8t_tt_1p20v_25c.lib",
-    "GDS_FILES": "dir::deps/ihp-sg13/libs/ez8/gds/*.gds",
-    "VERILOG_FILES_CELL_MODELS": "dir::deps/ihp-sg13/libs/ez8/verilog/*.v",
-    "CDL_FILE": "dir::deps/ihp-sg13/libs/ez8/cdl/ez130_8t.cdl"
+    "CELL_LEFS": "dir::$(PDK_LIB_DIR)/libs/ez8/lef/ez130_8t.lef",
+    "LIB": "dir::$(PDK_LIB_DIR)/libs/ez8/lib/ez130_8t_tt_1p20v_25c.lib",
+    "GDS_FILES": "dir::$(PDK_LIB_DIR)/libs/ez8/gds/*.gds",
+    "VERILOG_FILES_CELL_MODELS": "dir::$(PDK_LIB_DIR)/libs/ez8/verilog/*.v",
+    "CDL_FILE": "dir::$(PDK_LIB_DIR)/libs/ez8/cdl/ez130_8t.cdl"
   },
 
   "pdk::ihp-sg13cmos5l": {
     "STD_CELL_LIBRARY": "ez130_8t",
     "TECH_LEFS": {
-      "*": "dir::deps/ihp-sg13/libs/ez8/lef/ez130_sg13cmos5l_tech.lef"
+      "*": "dir::$(PDK_LIB_DIR)/libs/ez8/lef/ez130_sg13cmos5l_tech.lef"
     },
-    "CELL_LEFS": "dir::deps/ihp-sg13/libs/ez8/lef/ez130_8t.lef",
-    "LIB": "dir::deps/ihp-sg13/libs/ez8/lib/ez130_8t_tt_1p20v_25c.lib",
-    "GDS_FILES": "dir::deps/ihp-sg13/libs/ez8/gds/*.gds",
-    "VERILOG_FILES_CELL_MODELS": "dir::deps/ihp-sg13/libs/ez8/verilog/*.v",
-    "CDL_FILE": "dir::deps/ihp-sg13/libs/ez8/cdl/ez130_8t.cdl"
+    "CELL_LEFS": "dir::$(PDK_LIB_DIR)/libs/ez8/lef/ez130_8t.lef",
+    "LIB": "dir::$(PDK_LIB_DIR)/libs/ez8/lib/ez130_8t_tt_1p20v_25c.lib",
+    "GDS_FILES": "dir::$(PDK_LIB_DIR)/libs/ez8/gds/*.gds",
+    "VERILOG_FILES_CELL_MODELS": "dir::$(PDK_LIB_DIR)/libs/ez8/verilog/*.v",
+    "CDL_FILE": "dir::$(PDK_LIB_DIR)/libs/ez8/cdl/ez130_8t.cdl"
   }
 }
